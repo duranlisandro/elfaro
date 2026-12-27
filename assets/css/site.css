@@ -201,7 +201,7 @@ h3 { font-size: 1.25rem; }
 }
 .article-body blockquote p { font: italic 1.22rem/1.5 var(--serif); margin: 0 0 8px; }
 .article-body blockquote cite { font-style: normal; font-size: .82rem; color: var(--muted); }
-.cite { font-size: .68em; line-height: 0; margin-left: 1px; }
+.cite { font-size: .68em; line-height: 0; margin-left: 1px; white-space: nowrap; }
 .cite a { color: var(--teal); text-decoration: none; font-weight: 700; }
 .cite a:hover { text-decoration: underline; }
 

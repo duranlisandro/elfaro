@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://duranlisandro.github.io/elfaro/sitemap.xml

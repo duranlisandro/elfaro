@@ -242,8 +242,7 @@ h3 { font-size: 1.25rem; }
 .editor-avatar { margin: 0; }
 .editor-avatar img {
   width: 200px; height: 200px; border-radius: 50%; object-fit: cover;
-  border: 3px solid var(--amber); background: var(--ink);
-  box-shadow: 0 12px 30px rgba(14, 27, 42, .18);
+  filter: drop-shadow(0 10px 16px rgba(14, 27, 42, .18));
 }
 .editor-body h2 { margin: 0 0 4px; font-size: clamp(1.7rem, 3vw, 2.2rem); }
 .editor-role {

@@ -102,6 +102,10 @@ h3 { font-size: 1.25rem; }
 .lede { font-size: clamp(1.08rem, 1.7vw, 1.3rem); line-height: 1.55; color: #C9D6E2; margin: 0 0 18px; max-width: 34em; }
 .hero .byline { color: #93A6B8; }
 .byline { font-size: .86rem; letter-spacing: .02em; color: var(--muted); margin: 0; }
+.byline a { color: var(--teal); text-decoration-color: rgba(10, 127, 127, .45); text-underline-offset: 2px; }
+.byline a:hover { color: var(--ink); }
+.hero .byline a, .page-head .byline a { color: var(--cyan); text-decoration-color: rgba(111, 208, 222, .55); }
+.hero .byline a:hover, .page-head .byline a:hover { color: var(--white); }
 .hero-meta { font-size: .8rem; color: #8EA2B5; margin: 22px 0 0; letter-spacing: .03em; }
 
 .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }

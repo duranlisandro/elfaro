@@ -120,8 +120,6 @@ h3 { font-size: 1.25rem; }
 .btn-primary:hover { background: #8BDDE9; color: var(--ink); }
 .btn-ghost { border: 1px solid rgba(230, 240, 248, .38); color: #EAF0F6; }
 .btn-ghost:hover { border-color: var(--cyan); color: var(--cyan); }
-.cta .btn-ghost { border-color: rgba(14, 27, 42, .3); color: var(--ink); }
-.cta .btn-ghost:hover { border-color: var(--teal); color: var(--teal); }
 
 .hero-fig { margin: 0; }
 .hero-fig img { border-radius: 10px; box-shadow: 0 24px 60px rgba(0, 0, 0, .45); border: 1px solid rgba(255, 255, 255, .12); }

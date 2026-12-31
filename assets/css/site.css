@@ -337,3 +337,7 @@ h3 { font-size: 1.25rem; }
 .edition-sources summary { cursor: pointer; font: 700 .86rem var(--sans); color: var(--ink); padding: 6px 0; }
 .edition-sources summary:hover { color: var(--teal); }
 .edition-sources .sources { margin-top: 10px; }
+.foot-grid.no-edition { grid-template-columns: 1.4fr 1fr; }
+@media (max-width: 860px) { .foot-grid.no-edition { grid-template-columns: 1fr; } }
+.foot-grid.no-edition { grid-template-columns: 1.4fr 1fr; }
+@media (max-width: 860px) { .foot-grid.no-edition { grid-template-columns: 1fr; } }

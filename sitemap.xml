@@ -1,9 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://elfarodigitalonline.com/</loc></url>
-  <url><loc>https://elfarodigitalonline.com/edicion.html</loc></url>
+  <url><loc>https://elfarodigitalonline.com/ediciones/index.html</loc></url>
+  <url><loc>https://elfarodigitalonline.com/articulos/index.html</loc></url>
+  <url><loc>https://elfarodigitalonline.com/categorias/index.html</loc></url>
   <url><loc>https://elfarodigitalonline.com/editores.html</loc></url>
+  <url><loc>https://elfarodigitalonline.com/criterios.html</loc></url>
+  <url><loc>https://elfarodigitalonline.com/correcciones.html</loc></url>
+  <url><loc>https://elfarodigitalonline.com/creditos.html</loc></url>
+  <url><loc>https://elfarodigitalonline.com/especiales/index.html</loc></url>
+  <url><loc>https://elfarodigitalonline.com/edicion.html</loc></url>
   <url><loc>https://elfarodigitalonline.com/fuentes.html</loc></url>
+  <url><loc>https://elfarodigitalonline.com/404.html</loc></url>
   <url><loc>https://elfarodigitalonline.com/articulos/anticitera.html</loc></url>
   <url><loc>https://elfarodigitalonline.com/articulos/diales-calendario.html</loc></url>
   <url><loc>https://elfarodigitalonline.com/articulos/editorial.html</loc></url>
@@ -16,4 +24,33 @@
   <url><loc>https://elfarodigitalonline.com/articulos/cronologia-a.html</loc></url>
   <url><loc>https://elfarodigitalonline.com/articulos/cronologia-b.html</loc></url>
   <url><loc>https://elfarodigitalonline.com/articulos/legado-mitos.html</loc></url>
+  <url><loc>https://elfarodigitalonline.com/ediciones/002/index.html</loc></url>
+  <url><loc>https://elfarodigitalonline.com/ediciones/002/articulos/pan-aire.html</loc></url>
+  <url><loc>https://elfarodigitalonline.com/ediciones/002/articulos/editorial.html</loc></url>
+  <url><loc>https://elfarodigitalonline.com/ediciones/002/articulos/aire-tierra.html</loc></url>
+  <url><loc>https://elfarodigitalonline.com/ediciones/002/articulos/velocidad-pan.html</loc></url>
+  <url><loc>https://elfarodigitalonline.com/ediciones/002/articulos/ficha-proceso.html</loc></url>
+  <url><loc>https://elfarodigitalonline.com/ediciones/002/articulos/pan-polvora.html</loc></url>
+  <url><loc>https://elfarodigitalonline.com/ediciones/002/articulos/clara-premio.html</loc></url>
+  <url><loc>https://elfarodigitalonline.com/ediciones/002/articulos/ano-gas.html</loc></url>
+  <url><loc>https://elfarodigitalonline.com/ediciones/002/articulos/factura-futuro.html</loc></url>
+  <url><loc>https://elfarodigitalonline.com/ediciones/002/articulos/mitos-cierre.html</loc></url>
+  <url><loc>https://elfarodigitalonline.com/ediciones/002/articulos/cronologia-a.html</loc></url>
+  <url><loc>https://elfarodigitalonline.com/ediciones/002/articulos/cronologia-b.html</loc></url>
+  <url><loc>https://elfarodigitalonline.com/ediciones/002/articulos/investigadores-a.html</loc></url>
+  <url><loc>https://elfarodigitalonline.com/ediciones/002/articulos/investigadores-b.html</loc></url>
+  <url><loc>https://elfarodigitalonline.com/ediciones/002/articulos/placa-proceso.html</loc></url>
+  <url><loc>https://elfarodigitalonline.com/ediciones/002/articulos/placa-doble-cara.html</loc></url>
+  <url><loc>https://elfarodigitalonline.com/ediciones/002/articulos/placa-poblacion.html</loc></url>
+  <url><loc>https://elfarodigitalonline.com/ediciones/002/articulos/placa-zyklon.html</loc></url>
+  <url><loc>https://elfarodigitalonline.com/ediciones/002/fuentes.html</loc></url>
+  <url><loc>https://elfarodigitalonline.com/index.html</loc></url>
+  <url><loc>https://elfarodigitalonline.com/categorias/historia-de-la-ciencia.html</loc></url>
+  <url><loc>https://elfarodigitalonline.com/categorias/astronomia.html</loc></url>
+  <url><loc>https://elfarodigitalonline.com/categorias/arqueologia.html</loc></url>
+  <url><loc>https://elfarodigitalonline.com/categorias/quimica.html</loc></url>
+  <url><loc>https://elfarodigitalonline.com/categorias/tecnologia.html</loc></url>
+  <url><loc>https://elfarodigitalonline.com/categorias/sociedad.html</loc></url>
+  <url><loc>https://elfarodigitalonline.com/categorias/ambiente.html</loc></url>
+  <url><loc>https://elfarodigitalonline.com/categorias/editorial.html</loc></url>
 </urlset>

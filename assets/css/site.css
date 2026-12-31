@@ -333,3 +333,7 @@ h3 { font-size: 1.25rem; }
 @media (max-width: 860px) { .edition-grid { grid-template-columns: 1fr; } }
 .edition-actions { margin-top: 16px; }
 .edition-card .edition-actions .btn { padding: 11px 16px; }
+.edition-sources { margin: 18px 0 0; border-top: 1px solid var(--line); padding-top: 14px; }
+.edition-sources summary { cursor: pointer; font: 700 .86rem var(--sans); color: var(--ink); padding: 6px 0; }
+.edition-sources summary:hover { color: var(--teal); }
+.edition-sources .sources { margin-top: 10px; }

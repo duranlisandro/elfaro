@@ -331,3 +331,5 @@ h3 { font-size: 1.25rem; }
 .library-edition { margin-bottom: 48px; }
 .hero-credit { font-size: .72rem; color: #8EA2B5; margin-top: 8px; }
 @media (max-width: 860px) { .edition-grid { grid-template-columns: 1fr; } }
+.edition-actions { margin-top: 16px; }
+.edition-card .edition-actions .btn { padding: 11px 16px; }
